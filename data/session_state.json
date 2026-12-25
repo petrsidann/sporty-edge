@@ -1,6 +1,7 @@
 {
   "utc_date": "2026-12-25",
-  "session": "S3",
+  "session": "S1",
   "history_date": "2026-12-25",
-  "calibration_date": "2026-12-25"
+  "calibration_date": "2026-12-25",
+  "heartbeat_date": "2026-12-25"
 }
